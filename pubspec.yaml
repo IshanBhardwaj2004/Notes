@@ -1,0 +1,27 @@
+name: notes
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter          # ✅ CRITICAL - was missing
+  timeago: ^3.7.0
+  intl: ^0.20.0           # ✅ ADDED
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/logo/img.png"
+
+flutter:
+  uses-material-design: true    # ✅ correct indentation
